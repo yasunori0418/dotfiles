@@ -162,6 +162,7 @@ let
     teammateMode = "in-process";
     agentPushNotifEnabled = true;
     advisorModel = "fable";
+    idleCompaction = false;
 
     pluginConfigs = {
       "agents-md@builtin" = {
