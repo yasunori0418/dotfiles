@@ -163,6 +163,7 @@ let
     agentPushNotifEnabled = true;
     advisorModel = "fable";
     idleCompaction = false;
+    autoCompactEnabled = false;
 
     pluginConfigs = {
       "agents-md@builtin" = {
