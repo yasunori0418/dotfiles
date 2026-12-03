@@ -36,7 +36,7 @@
     nix-claude-code.url = "github:ryoppippi/nix-claude-code";
     cryoflow.url = "github:yasunori0418/cryoflow";
     arto.url = "github:arto-app/Arto";
-    cclens.url = "github:lambdalisue/cclens/v0.5.0";
+    cclens.url = "git+https://github.com/lambdalisue/cclens?ref=refs/tags/v0.5.0&shallow=1";
     neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay";
     nix-index-database = {
       url = "github:nix-community/nix-index-database";
