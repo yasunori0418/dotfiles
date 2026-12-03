@@ -112,16 +112,16 @@ enter = 'mode main'
 esc = 'mode main'
 
 [workspace-to-monitor-force-assignment]
-1 = 'main'
-2 = 'secondary'
-3 = 'secondary'
-4 = 'secondary'
-5 = 'secondary'
-6 = 'secondary'
-7 = 'secondary'
-8 = 'secondary'
-9 = 'secondary'
-10 = 'secondary'
+1 = '^built-in retina display$'
+2 = ['secondary']
+3 = ['secondary']
+4 = ['secondary']
+5 = ['secondary']
+6 = ['secondary']
+7 = ['secondary']
+8 = ['secondary', 'K16ZB']
+9 = ['secondary', 'K16ZB']
+10 = ['secondary', 'K16ZB']
 
 [[on-window-detected]]
 check-further-callbacks = true
