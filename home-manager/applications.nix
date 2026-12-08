@@ -91,7 +91,7 @@ in
       gnumake
       leaf-markdown-viewer
       lefthook
-      lemonade
+      # lemonade
       llmAgentsPkgs.herdr
       mermaid-cli # let で darwin 向けに上書き
       mise
