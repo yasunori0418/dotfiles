@@ -1,6 +1,6 @@
 # ls command aliases.
 if [[ $(command -v eza) ]]; then
-    alias eza='eza --color=always --icons -F'
+    alias eza='eza --color=always --icons=auto --classify=always'
     alias ls='eza'
     alias ll='eza -l --git'
     alias la='ll -a'
