@@ -93,6 +93,7 @@ in
       lefthook
       # lemonade
       llmAgentsPkgs.herdr
+      llmAgentsPkgs.herdr-core
       mermaid-cli # let で darwin 向けに上書き
       mise
       myNurPkgs.deno
