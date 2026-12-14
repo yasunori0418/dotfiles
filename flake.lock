@@ -224,11 +224,11 @@
         "treefmt-nix": "treefmt-nix_6"
       },
       "locked": {
-        "lastModified": 1796870524,
-        "narHash": "sha256-HEtNiFgEkU9572gW9MOvYueGlOdYbTaLXfGcNhRrxb0=",
+        "lastModified": 1796965248,
+        "narHash": "sha256-PDY2TbvEuDIL6y5OinkNfRlFDnfPMRV8vpBg3/31sLA=",
         "owner": "haruki7049",
         "repo": "deno-overlay",
-        "rev": "0e2c07b9ae5f73cc4b210c316a24774676544281",
+        "rev": "a0ce6e46bc056a9037a2a086c8598a3d648ebb6b",
         "type": "github"
       },
       "original": {
@@ -1217,11 +1217,11 @@
     },
     "nixpkgs_13": {
       "locked": {
-        "lastModified": 1796739320,
-        "narHash": "sha256-rBwpUr767wnbGsb/7X+EfDzkbY//HPduw1gSK2M5jGI=",
+        "lastModified": 1797024251,
+        "narHash": "sha256-9VCZAHS3oQT7vzDKhjNkBHUmtvBx/83xRaDsR0+qYyc=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "9215894a320ddc5c43b6bae70a5aee66b7fe061a",
+        "rev": "5845f98838c97f955775009bea141c8e442b692c",
         "type": "github"
       },
       "original": {
@@ -1249,11 +1249,11 @@
     },
     "nixpkgs_15": {
       "locked": {
-        "lastModified": 1796739320,
-        "narHash": "sha256-rBwpUr767wnbGsb/7X+EfDzkbY//HPduw1gSK2M5jGI=",
+        "lastModified": 1797024251,
+        "narHash": "sha256-9VCZAHS3oQT7vzDKhjNkBHUmtvBx/83xRaDsR0+qYyc=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "9215894a320ddc5c43b6bae70a5aee66b7fe061a",
+        "rev": "5845f98838c97f955775009bea141c8e442b692c",
         "type": "github"
       },
       "original": {
@@ -1537,11 +1537,11 @@
         "nixpkgs": "nixpkgs_14"
       },
       "locked": {
-        "lastModified": 1796920792,
-        "narHash": "sha256-wDDXfhfm9ncWX2BpKq/OIiEDOtO59VcBGVnmJNZJJMQ=",
+        "lastModified": 1797176844,
+        "narHash": "sha256-1UCh4V8vr2l/OrYeVgwVdDHORYG0XsY0PHi1rqJRqpg=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "33323a2a71411c41414a6cd8e761ec76e436a2cc",
+        "rev": "620b6d10bec8609fc1978eeab96076a56cbf8221",
         "type": "github"
       },
       "original": {
@@ -1558,11 +1558,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796856466,
-        "narHash": "sha256-XfAGC9Fq1DchYK5NRa8yKjlX5spvoUjupnnZst5hvmA=",
+        "lastModified": 1797119647,
+        "narHash": "sha256-G/WGHDOwMCMp+W+cPDQWyB0SZgf0ZC53rXZX6ER+Dbg=",
         "owner": "cledouarec",
         "repo": "sara",
-        "rev": "ec5b34f8991e069b5df35f90066f14cae4616b38",
+        "rev": "4112eeef7605d4de00f880d0792e5c8435ef4db8",
         "type": "github"
       },
       "original": {
@@ -1888,11 +1888,11 @@
         "vim-src": "vim-src"
       },
       "locked": {
-        "lastModified": 1796886880,
-        "narHash": "sha256-IfoU1knXMFmR+Q2V2i6eIh4l4g8V67RBiOxNW0v/xPw=",
+        "lastModified": 1797143355,
+        "narHash": "sha256-1FVBObEX5CrsBPUAA8FXo29VROBA33CAYb5e+AtzPUo=",
         "owner": "kawarimidoll",
         "repo": "vim-overlay",
-        "rev": "8e409dbcb8b40effbe7e68a6ec8b0ff80641f97e",
+        "rev": "fb0f5f7ddaca45399f54d8a3cb08a69aff81ef2f",
         "type": "github"
       },
       "original": {
@@ -1904,11 +1904,11 @@
     "vim-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796851490,
-        "narHash": "sha256-TQDkH2GmvlvqG+jXu3njHAlD61NFYEkjOnhGDcH0A4Y=",
+        "lastModified": 1796936292,
+        "narHash": "sha256-CUriO2518hitUecrmbtGcz21LAElyvjQt2tU1a6Xr14=",
         "owner": "vim",
         "repo": "vim",
-        "rev": "5c8595493f0a9f93e1283fafb1f4b444f56b3581",
+        "rev": "9f991e84ad2177f94d4223aa570c40dd8a40f8b1",
         "type": "github"
       },
       "original": {
@@ -1931,11 +1931,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796940256,
-        "narHash": "sha256-tOaqwfnNpgwvn2ebaMTOVEW/lwxx79dyNBInxg61msE=",
+        "lastModified": 1797210541,
+        "narHash": "sha256-KjggSYm7g20trnUAIRHiv/lX8mL4SoL4f5N9WJt/kHc=",
         "owner": "max-sixty",
         "repo": "worktrunk",
-        "rev": "124233120963fbd558e6d3f995b4c279f2f430a5",
+        "rev": "aa4ec83c36fd13e91551b9434a5d47b4233e460c",
         "type": "github"
       },
       "original": {
@@ -2035,11 +2035,11 @@
         "xremap-flake": "xremap-flake_2"
       },
       "locked": {
-        "lastModified": 1796965638,
-        "narHash": "sha256-p8qjD9tjyFgTYgDZGTyi+U0GcUa6Cb0Mr0SCRy1u0Xk=",
+        "lastModified": 1797216272,
+        "narHash": "sha256-Mj4w7LljclHqEpouMl960dA+a+qget1I8aXa97JayJU=",
         "owner": "yasunori0418",
         "repo": "nur-packages",
-        "rev": "bf97d5d7a656ff2922078f47f1796ee5231461fa",
+        "rev": "ef71a33738980e39b4fdd3e0776160564d9e4142",
         "type": "github"
       },
       "original": {
