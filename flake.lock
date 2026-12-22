@@ -1481,6 +1481,7 @@
         "nixpkgs": "nixpkgs_12",
         "nixpkgs-stable": "nixpkgs-stable",
         "skk-dict": "skk-dict",
+        "skk-jawiki": "skk-jawiki",
         "systems": "systems_6",
         "tirith": "tirith",
         "treefmt-nix": "treefmt-nix_5",
@@ -1586,6 +1587,18 @@
         "owner": "skk-dev",
         "repo": "dict",
         "type": "github"
+      }
+    },
+    "skk-jawiki": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-0pac+liyJ75k2YOqxEMthTsVfqFSmHVdJWUrEmVl6j4=",
+        "type": "file",
+        "url": "https://github.com/tokuhirom/jawiki-kana-kanji-dict/releases/download/v2026.12.21.215743/SKK-JISYO.jawiki"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/tokuhirom/jawiki-kana-kanji-dict/releases/download/v2026.12.21.215743/SKK-JISYO.jawiki"
       }
     },
     "systems": {

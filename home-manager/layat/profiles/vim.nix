@@ -80,6 +80,8 @@ in
       # どの辞書を使うかは nvim 側（lua/user/plugins/skkeleton.lua）で選ぶ。
       # 更新は `nix flake update skk-dict` + `make layat-apply P=vim`。
       ".local/share/skk/dict".src = inputs.skk-dict;
+      # Wikipedia 日本語版由来の辞書（単体ファイル）。更新は flake.nix のタグを書き換える。
+      ".local/share/skk/SKK-JISYO.jawiki".src = inputs.skk-jawiki;
     };
   MacOS = { };
   Linux = { };

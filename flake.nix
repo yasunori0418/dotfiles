@@ -80,6 +80,12 @@
       url = "github:skk-dev/dict";
       flake = false;
     };
+    # 辞書は GitHub Releases でのみ配布される。更新はタグを書き換えて `nix flake lock`。
+    # releases/latest の URL は中身が変わると lock の narHash と食い違うため使わない。
+    skk-jawiki = {
+      url = "file+https://github.com/tokuhirom/jawiki-kana-kanji-dict/releases/download/v2026.12.21.215743/SKK-JISYO.jawiki";
+      flake = false;
+    };
   };
 
   nixConfig = {

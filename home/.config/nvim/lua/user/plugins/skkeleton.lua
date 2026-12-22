@@ -66,7 +66,7 @@ local function resolve_dict(name)
     return vim.uv.fs_realpath(link) or link
 end
 local basic_dict = resolve_dict("dict")
--- local jawiki_dict = dpp.get("jawiki-kana-kanji-dict").path
+local jawiki_dict = resolve_dict("SKK-JISYO.jawiki")
 
 local M = {}
 
@@ -76,7 +76,7 @@ function M.init()
         globalDictionaries = {
             joinpath(basic_dict, "SKK-JISYO.L"),
             joinpath(basic_dict, "SKK-JISYO.propernoun"),
-            -- joinpath(jawiki_dict, "SKK-JISYO.jawiki"),
+            jawiki_dict,
             joinpath(basic_dict, "SKK-JISYO.emoji"),
             joinpath(basic_dict, "SKK-JISYO.jinmei"),
         },

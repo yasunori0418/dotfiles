@@ -182,9 +182,9 @@
 		<key>active</key>
 		<true/>
 		<key>location</key>
-		<string>~/.cache/dpp/repos/github.com/tokuhirom/jawiki-kana-kanji-dict/SKK-JISYO.jawiki</string>
+		<string>~/.local/share/skk/SKK-JISYO.jawiki</string>
 		<key>type</key>
-		<integer>0</integer>
+		<integer>5</integer>
 	</dict>
 	<dict>
 		<key>active</key>

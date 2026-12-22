@@ -58,10 +58,6 @@ on_cmd = ['ShowtimeStart', 'ShowtimeResume']
 repo = 'github.com/itchyny/calendar.vim'
 on_cmd = 'Calendar'
 
-[[plugins]] # for skkeleton
-repo = 'github.com/tokuhirom/jawiki-kana-kanji-dict'
-if = false
-
 [[plugins]]
 repo = 'github.com/nvim-lua/plenary.nvim'
 
