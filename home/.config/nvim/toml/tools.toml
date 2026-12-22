@@ -59,10 +59,6 @@ repo = 'github.com/itchyny/calendar.vim'
 on_cmd = 'Calendar'
 
 [[plugins]] # for skkeleton
-repo = 'github.com/skk-dev/dict'
-if = false
-
-[[plugins]] # for skkeleton
 repo = 'github.com/tokuhirom/jawiki-kana-kanji-dict'
 if = false
 

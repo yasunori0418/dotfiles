@@ -1480,6 +1480,7 @@
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_12",
         "nixpkgs-stable": "nixpkgs-stable",
+        "skk-dict": "skk-dict",
         "systems": "systems_6",
         "tirith": "tirith",
         "treefmt-nix": "treefmt-nix_5",
@@ -1568,6 +1569,22 @@
       "original": {
         "owner": "cledouarec",
         "repo": "sara",
+        "type": "github"
+      }
+    },
+    "skk-dict": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1775938739,
+        "narHash": "sha256-xKMtHB54kVSwwwr+v248ewa7dwuavYVmc6KHrZwSdnM=",
+        "owner": "skk-dev",
+        "repo": "dict",
+        "rev": "0a164e6b990c5eb5b59eb7d8789f08865dc2f644",
+        "type": "github"
+      },
+      "original": {
+        "owner": "skk-dev",
+        "repo": "dict",
         "type": "github"
       }
     },

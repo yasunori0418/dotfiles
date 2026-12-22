@@ -76,6 +76,10 @@
       url = "github:cloudmanic/herdr-plus";
       flake = false;
     };
+    skk-dict = {
+      url = "github:skk-dev/dict";
+      flake = false;
+    };
   };
 
   nixConfig = {

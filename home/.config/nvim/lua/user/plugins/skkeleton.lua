@@ -58,8 +58,14 @@ local function l2x_maps()
 end
 
 local joinpath = vim.fs.joinpath
-local dpp = require("dpp")
-local basic_dict = dpp.get("dict").path
+-- layatが配置するSKK辞書(home-manager/layat/profiles/vim.nix)
+-- deno_kvは辞書のパスとmtimeで再取り込みを判定するが、nix storeのmtimeは常に1なので、
+-- symlinkのまま渡すと辞書を更新しても反映されない。更新ごとに変わるstoreの実体パスを渡す。
+local function resolve_dict(name)
+    local link = vim.fn.expand(joinpath("~/.local/share/skk", name)) --[[@as string]]
+    return vim.uv.fs_realpath(link) or link
+end
+local basic_dict = resolve_dict("dict")
 -- local jawiki_dict = dpp.get("jawiki-kana-kanji-dict").path
 
 local M = {}

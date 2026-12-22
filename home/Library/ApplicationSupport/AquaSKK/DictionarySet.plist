@@ -166,7 +166,7 @@
 		<key>active</key>
 		<true/>
 		<key>location</key>
-		<string>~/.cache/dpp/repos/github.com/skk-dev/dict/SKK-JISYO.L</string>
+		<string>~/.local/share/skk/dict/SKK-JISYO.L</string>
 		<key>type</key>
 		<integer>0</integer>
 	</dict>
@@ -174,7 +174,7 @@
 		<key>active</key>
 		<true/>
 		<key>location</key>
-		<string>~/.cache/dpp/repos/github.com/skk-dev/dict/SKK-JISYO.propernoun</string>
+		<string>~/.local/share/skk/dict/SKK-JISYO.propernoun</string>
 		<key>type</key>
 		<integer>0</integer>
 	</dict>
@@ -190,7 +190,7 @@
 		<key>active</key>
 		<true/>
 		<key>location</key>
-		<string>~/.cache/dpp/repos/github.com/skk-dev/dict/SKK-JISYO.emoji</string>
+		<string>~/.local/share/skk/dict/SKK-JISYO.emoji</string>
 		<key>type</key>
 		<integer>5</integer>
 	</dict>
@@ -198,7 +198,7 @@
 		<key>active</key>
 		<true/>
 		<key>location</key>
-		<string>~/.cache/dpp/repos/github.com/skk-dev/dict/SKK-JISYO.jinmei</string>
+		<string>~/.local/share/skk/dict/SKK-JISYO.jinmei</string>
 		<key>type</key>
 		<integer>0</integer>
 	</dict>

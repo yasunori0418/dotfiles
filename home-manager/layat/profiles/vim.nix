@@ -1,5 +1,6 @@
-# profile `vim`: nvim / dpp / vim / ideavim と nixpkgs 由来の treesitter parser。
+# profile `vim`: nvim / dpp / vim / ideavim と nixpkgs 由来の treesitter parser、skkeleton 用の SKK 辞書。
 {
+  inputs,
   pkgs,
   xdgConfigMap,
   ...
@@ -75,6 +76,10 @@ in
         ];
         subpath = "parser";
       };
+      # skkeleton の globalDictionaries が参照する SKK 辞書（skk-dev/dict のリポジトリ全体）。
+      # どの辞書を使うかは nvim 側（lua/user/plugins/skkeleton.lua）で選ぶ。
+      # 更新は `nix flake update skk-dict` + `make layat-apply P=vim`。
+      ".local/share/skk/dict".src = inputs.skk-dict;
     };
   MacOS = { };
   Linux = { };
