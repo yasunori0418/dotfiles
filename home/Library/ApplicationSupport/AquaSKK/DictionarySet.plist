@@ -206,6 +206,14 @@
 		<key>active</key>
 		<true/>
 		<key>location</key>
+		<string>~/.local/share/skk/dict/SKK-JISYO.edict2</string>
+		<key>type</key>
+		<integer>5</integer>
+	</dict>
+	<dict>
+		<key>active</key>
+		<true/>
+		<key>location</key>
 		<string></string>
 		<key>type</key>
 		<integer>2</integer>

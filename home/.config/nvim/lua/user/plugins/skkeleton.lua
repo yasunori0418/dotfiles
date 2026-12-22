@@ -79,6 +79,7 @@ function M.init()
             jawiki_dict,
             joinpath(basic_dict, "SKK-JISYO.emoji"),
             joinpath(basic_dict, "SKK-JISYO.jinmei"),
+            joinpath(basic_dict, "SKK-JISYO.edict2"),
         },
         sources = { "deno_kv" },
         userDictionary = [[~/.skk/skkeleton]],
