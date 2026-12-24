@@ -58,6 +58,6 @@ in
       # keep-sorted end
     ]
   );
-  MacOS = { };
+  MacOS = ghExtension (pkgs.callPackage ../../packages/gh-asset.nix { });
   Linux = { };
 }
