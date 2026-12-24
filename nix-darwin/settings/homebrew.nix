@@ -21,15 +21,6 @@
     brews = [
       "watch"
       "tfenv"
-      "gh"
-      "gh-asset"
-    ];
-    taps = [
-      {
-        # Homebrew 6.0.0以降は非公式tapをtrusted宣言しないとactivation時にformula/caskの読み込みを拒否する
-        name = "YuitoSato/gh-asset";
-        trusted = true;
-      }
     ];
   };
 
