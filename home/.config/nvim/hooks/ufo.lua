@@ -107,4 +107,14 @@ ufo.setup({
     end,
 })
 
+-- ddt-ui-terminalはenewしたバッファをjobstart()で端末化するため、ufoは通常バッファとしてattachしてしまう。
+-- 端末化によるbuftypeの変更はOptionSetで検知されず、行数の不整合でエラーになるので明示的にdetachする。
+vim.api.nvim_create_autocmd("TermOpen", {
+    group = require("user.utils").vimrc_augroup,
+    desc = "Detach nvim-ufo from terminal buffer",
+    callback = function(event)
+        ufo.detach(event.buf)
+    end,
+})
+
 -- }}}
