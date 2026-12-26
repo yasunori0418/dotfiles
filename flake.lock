@@ -224,11 +224,11 @@
         "treefmt-nix": "treefmt-nix_6"
       },
       "locked": {
-        "lastModified": 1796965248,
-        "narHash": "sha256-PDY2TbvEuDIL6y5OinkNfRlFDnfPMRV8vpBg3/31sLA=",
+        "lastModified": 1797998888,
+        "narHash": "sha256-rvHSUzInSjdJJJDbK+8cWWx8IaemkZriRoxLOMI44OQ=",
         "owner": "haruki7049",
         "repo": "deno-overlay",
-        "rev": "a0ce6e46bc056a9037a2a086c8598a3d648ebb6b",
+        "rev": "6eca220bd8ec38a69a6187e640ce08635c928d0a",
         "type": "github"
       },
       "original": {
@@ -716,11 +716,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1798158294,
-        "narHash": "sha256-kfxTcR3hJmqdrU4O92hF74EiCw2BCHjuRLG5kSmzSDY=",
+        "lastModified": 1798158634,
+        "narHash": "sha256-pAVkpxn3ZdKt3KFSZd7MgCzDd4TxB07Z89dndggVj3o=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "450819ba12e011fa0bb4243ea6329d7ddaa2d0d1",
+        "rev": "e160667e5cdde7c735a8b901c4c90cd13f869b4a",
         "type": "github"
       },
       "original": {
@@ -1539,11 +1539,11 @@
         "nixpkgs": "nixpkgs_14"
       },
       "locked": {
-        "lastModified": 1797928851,
-        "narHash": "sha256-pXkQXqGyuZ4H110nYi+pavdaaCNVsfbCxShLK3Ay378=",
+        "lastModified": 1798141607,
+        "narHash": "sha256-+iYIytyKcriYO5+NlCPa9pNllYLcE+hQg0rSODPBGrI=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "89ad41d86bb5421d52198948dcbaf30279c071cc",
+        "rev": "d4c16057e15ae2f8bb7111d065bdbb6cd50dfae3",
         "type": "github"
       },
       "original": {
@@ -1560,11 +1560,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797498405,
-        "narHash": "sha256-pHFiuZrYo3vqIGEFct0SypyU+eTibG7FP1vXCb0brhI=",
+        "lastModified": 1798074453,
+        "narHash": "sha256-O6lipnEPIvrYdneT6OMOf2ZytacuOj/KuxmhY/U+xMM=",
         "owner": "cledouarec",
         "repo": "sara",
-        "rev": "598ac19ed493eaf3ffab4a67a5f52b9d7fc4e5a8",
+        "rev": "92a74a60dbe1c80a96cb031a7be33e3a02c16c6a",
         "type": "github"
       },
       "original": {
@@ -1918,11 +1918,11 @@
         "vim-src": "vim-src"
       },
       "locked": {
-        "lastModified": 1797922750,
-        "narHash": "sha256-Gr+bwxPIVTFNLv+xIwCCUjYE7MiTJfcOF61DbfpiWEk=",
+        "lastModified": 1798102004,
+        "narHash": "sha256-S5vKExQTqM5Xsxg99GOec9Ln6v/BhFacAbl258AE/8s=",
         "owner": "kawarimidoll",
         "repo": "vim-overlay",
-        "rev": "01f3bd72fdc9d886ef100de40f12531126300317",
+        "rev": "661780cf5996ac2ec192ada1a495b3c37005797b",
         "type": "github"
       },
       "original": {
@@ -1934,11 +1934,11 @@
     "vim-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797870417,
-        "narHash": "sha256-PVMttbFXMPYPNDZlYEKq0V6bsnFLPQBQptufDCHB77g=",
+        "lastModified": 1798047817,
+        "narHash": "sha256-TQOcCTY0kodA7z5yaFtjQXZhaOv70KxtdRVIzLHKymk=",
         "owner": "vim",
         "repo": "vim",
-        "rev": "ee9434ead6e04fd7fe0a95e71835e9782f7baa40",
+        "rev": "4fabb7cb36b19bcb4713336d29c12226f395eeb6",
         "type": "github"
       },
       "original": {
@@ -1961,11 +1961,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797932872,
-        "narHash": "sha256-IqZpfNCvcGqUv5ubLcV9v3QBXjuWk7tHOk4xKHd23ys=",
+        "lastModified": 1798086594,
+        "narHash": "sha256-F1qHckH+/WZ1WdZImVSi/xkFLG7Xc7XpyYfVl4gwDKA=",
         "owner": "max-sixty",
         "repo": "worktrunk",
-        "rev": "ea767feb4c78051d549c031dc5cf1d8c9013c992",
+        "rev": "762807aade2aedfedabcc0e488fae79486248889",
         "type": "github"
       },
       "original": {
@@ -2065,11 +2065,11 @@
         "xremap-flake": "xremap-flake_2"
       },
       "locked": {
-        "lastModified": 1797953072,
-        "narHash": "sha256-li2seWCvhUCeNfo++HW3XJKbT1wGEInM5VCHZUu23fc=",
+        "lastModified": 1798161543,
+        "narHash": "sha256-acZh5Oo103WqQyedyHAssWJD8A9NpyUpQu49V4Jgddg=",
         "owner": "yasunori0418",
         "repo": "nur-packages",
-        "rev": "ef3ce56ab6acf580d06ea6e2bf4b1eff2b0c8fbd",
+        "rev": "849e22321f359ca29d2927f9ae86869aaa515174",
         "type": "github"
       },
       "original": {
