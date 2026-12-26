@@ -276,9 +276,9 @@ in
       grim
       gthumb
       kdePackages.okular
+      kooha
       nwg-displays
       pavucontrol
-      peek
       rofi
       rofi-power-menu
       showmethekey
