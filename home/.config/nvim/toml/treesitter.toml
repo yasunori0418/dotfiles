@@ -1,6 +1,6 @@
 [[plugins]] # nvim-treesitter
 repo = 'github.com/nvim-treesitter/nvim-treesitter'
-rev = "main"
+rev = "29212d826054bb2948fa9d3a99eca9bf6a050eb2" # nixpkgs の parser と揃うまで固定
 hooks_file = '$HOOKS_DIR/treesitter.lua'
 on_event = ['BufRead', 'CursorHold']
 
