@@ -264,6 +264,7 @@ in
 
     desktopApps = with pkgs; [
       # keep-sorted start
+      (rofi.override { plugins = [ pkgs.rofi-calc ]; })
       blueman
       brightnessctl
       clipmenu
@@ -278,7 +279,6 @@ in
       kooha
       nwg-displays
       pavucontrol
-      rofi
       rofi-power-menu
       showmethekey
       slack
