@@ -270,7 +270,6 @@ in
       dunst
       feh
       # font-manager
-      fuzzel
       gimp
       gparted # let で pkexec 経由に上書き
       grim
