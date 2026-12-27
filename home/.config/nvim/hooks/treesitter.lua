@@ -4,7 +4,7 @@ treesitter.setup({
     install_dir = vim.fs.joinpath(vim.fn.stdpath("data"), "treesitter"),
 })
 
-vim.treesitter.language.register("bash", { "sh", "zsh" })
+vim.treesitter.language.register("bash", { "sh", "zsh", "bats" })
 
 vim.treesitter.language.register("sway", { "swayconfig" })
 
@@ -25,6 +25,7 @@ vim.api.nvim_create_autocmd("FileType", {
     pattern = {
         -- keep-sorted start
         "bash",
+        "bats",
         "css",
         "diff",
         "dockerfile",
