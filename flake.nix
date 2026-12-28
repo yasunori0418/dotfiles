@@ -1,93 +1,6 @@
 {
   description = "My dotfiles, all my wisdom, my castle.";
 
-  inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575";
-    nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-26.05";
-    nixos-hardware.url = "github:NixOS/nixos-hardware/master";
-    flake-parts.url = "github:hercules-ci/flake-parts";
-    mac-app-util = {
-      url = "github:hraban/mac-app-util";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    yasunori-nur.url = "github:yasunori0418/nur-packages";
-    claude-desktop = {
-      url = "github:k3d3/claude-desktop-linux-flake";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    treefmt-nix = {
-      url = "github:numtide/treefmt-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    systems.url = "github:nix-systems/default";
-    xremap-flake = {
-      url = "github:xremap/nix-flake";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    home-manager = {
-      url = "github:nix-community/home-manager";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    nix-darwin = {
-      url = "github:nix-darwin/nix-darwin";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    llm-agents-nix.url = "github:numtide/llm-agents.nix";
-    nix-claude-code.url = "github:ryoppippi/nix-claude-code";
-    cryoflow.url = "github:yasunori0418/cryoflow";
-    arto.url = "github:arto-app/Arto";
-    cclens.url = "git+https://github.com/lambdalisue/cclens?ref=refs/tags/v0.5.0&shallow=1";
-    neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay";
-    nix-index-database = {
-      url = "github:nix-community/nix-index-database";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    layat.url = "github:yasunori0418/layat";
-
-    matt-skills = {
-      url = "github:mattpocock/skills";
-      flake = false;
-    };
-    yomiyasu = {
-      url = "github:nanaism/yomiyasu";
-      flake = false;
-    };
-    yasunori-skills = {
-      url = "github:yasunori0418/skills";
-      flake = false;
-    };
-    tirith = {
-      url = "github:sheeki03/tirith";
-      flake = false;
-    };
-    herdr = {
-      url = "github:herdrdev/herdr";
-      flake = false;
-    };
-    herdr-worktrunk = {
-      url = "github:devashish2203/herdr-worktrunk";
-      flake = false;
-    };
-    herdr-navigator = {
-      url = "github:thanhdat77/herdr-navigator";
-      flake = false;
-    };
-    herdr-plus = {
-      url = "github:cloudmanic/herdr-plus";
-      flake = false;
-    };
-    skk-dict = {
-      url = "github:skk-dev/dict";
-      flake = false;
-    };
-    # 辞書は GitHub Releases でのみ配布される。更新はタグを書き換えて `nix flake lock`。
-    # releases/latest の URL は中身が変わると lock の narHash と食い違うため使わない。
-    skk-jawiki = {
-      url = "file+https://github.com/tokuhirom/jawiki-kana-kanji-dict/releases/download/v2026.12.21.215743/SKK-JISYO.jawiki";
-      flake = false;
-    };
-  };
-
   nixConfig = {
     extra-substituters = [
       "https://cache.nixos.org/"
@@ -113,12 +26,29 @@
   };
 
   outputs =
-    {
-      # self,
-      flake-parts,
-      ...
-    }@inputs:
-    flake-parts.lib.mkFlake { inherit inputs; } (
+    { self, ... }:
+    let
+      # 依存は flake の inputs ではなく .tack/pins.toml で管理する。
+      tack = import ./.tack;
+      inherit (tack.nixpkgs) lib;
+      pins = lib.pipe tack [
+        # _ で始まる属性と __functor は tack の管理用なので、inputs として渡さない。
+        (lib.flip removeAttrs [
+          "_meta"
+          "_patched"
+          "__functor"
+        ])
+        # fetch / fixed の pin は素の文字列なので、flake = false の input と同じ { outPath } に揃える。
+        (lib.mapAttrs (_: pin: if lib.isString pin then { outPath = pin; } else pin))
+      ];
+      # flake-parts の inputs' は引数の inputs ではなく self.inputs を読むため、self 側にも載せる。
+      inputs = pins // {
+        self = self // {
+          inputs = pins;
+        };
+      };
+    in
+    inputs.flake-parts.lib.mkFlake { inherit inputs; } (
       { withSystem, flake-parts-lib, ... }:
       let
         # ref: https://flake.parts/dogfood-a-reusable-module.html?highlight=imports#example-with-importapply

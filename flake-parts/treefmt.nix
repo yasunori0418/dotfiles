@@ -10,6 +10,8 @@ _: {
     {
       treefmt = {
         projectRootFile = "flake.nix";
+        # tack が配布する resolver。上流との差分を増やさないよう整形しない。
+        settings.global.excludes = [ ".tack/default.nix" ];
         programs = {
           keep-sorted.enable = true;
           beautysh = {

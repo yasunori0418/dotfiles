@@ -1,0 +1,116 @@
+[all_follow]
+treefmt-nix = "treefmt-nix"
+
+[omit_inputs]
+names = ["flake-compat", "git-hooks", "namaka", "nix-github-actions"]
+
+[inputs.nixpkgs]
+url = "github:NixOS/nixpkgs?rev=1e69be93f90631933f1b6cb823bc985c152d2575"
+
+[inputs.nixpkgs-stable]
+url = "github:NixOS/nixpkgs/nixos-26.05"
+
+[inputs.nixos-hardware]
+url = "github:NixOS/nixos-hardware/master"
+
+[inputs.flake-parts]
+url = "github:hercules-ci/flake-parts"
+
+[inputs.mac-app-util]
+url = "github:hraban/mac-app-util"
+follows = { nixpkgs = "nixpkgs" }
+
+[inputs.yasunori-nur]
+url = "github:yasunori0418/nur-packages"
+
+[inputs.claude-desktop]
+url = "github:k3d3/claude-desktop-linux-flake"
+follows = { nixpkgs = "nixpkgs" }
+
+[inputs.treefmt-nix]
+url = "github:numtide/treefmt-nix"
+follows = { nixpkgs = "nixpkgs" }
+
+[inputs.systems]
+url = "github:nix-systems/default"
+
+[inputs.xremap-flake]
+url = "github:xremap/nix-flake"
+follows = { nixpkgs = "nixpkgs" }
+
+[inputs.home-manager]
+url = "github:nix-community/home-manager"
+follows = { nixpkgs = "nixpkgs" }
+
+[inputs.nix-darwin]
+url = "github:nix-darwin/nix-darwin"
+follows = { nixpkgs = "nixpkgs" }
+
+[inputs.llm-agents-nix]
+url = "github:numtide/llm-agents.nix"
+
+[inputs.nix-claude-code]
+url = "github:ryoppippi/nix-claude-code"
+
+[inputs.cryoflow]
+url = "github:yasunori0418/cryoflow"
+
+[inputs.arto]
+url = "github:arto-app/Arto"
+
+[inputs.cclens]
+url = "git+https://github.com/lambdalisue/cclens?ref=refs/tags/v0.5.0&shallow=1"
+
+[inputs.neovim-nightly-overlay]
+url = "github:nix-community/neovim-nightly-overlay"
+
+[inputs.nix-index-database]
+url = "github:nix-community/nix-index-database"
+follows = { nixpkgs = "nixpkgs" }
+
+[inputs.layat]
+url = "github:yasunori0418/layat"
+omit_inputs = ["haumea", "home-manager", "nix-darwin"]
+
+[inputs.matt-skills]
+url = "github:mattpocock/skills"
+type = "fetch"
+
+[inputs.yomiyasu]
+url = "github:nanaism/yomiyasu"
+type = "fetch"
+
+[inputs.yasunori-skills]
+url = "github:yasunori0418/skills"
+type = "fetch"
+
+[inputs.tirith]
+url = "github:sheeki03/tirith"
+type = "fetch"
+
+[inputs.herdr]
+url = "github:herdrdev/herdr"
+type = "fetch"
+
+[inputs.herdr-worktrunk]
+url = "github:devashish2203/herdr-worktrunk"
+type = "fetch"
+
+[inputs.herdr-navigator]
+url = "github:thanhdat77/herdr-navigator"
+type = "fetch"
+
+[inputs.herdr-plus]
+url = "github:cloudmanic/herdr-plus"
+type = "fetch"
+
+[inputs.skk-dict]
+url = "github:skk-dev/dict"
+type = "fetch"
+
+# 辞書は GitHub Releases でのみ配布される。更新はタグを書き換えて `tack update --accept skk-jawiki`。
+# releases/latest の URL は中身が変わると lock のハッシュと食い違うため使わない。
+[inputs.skk-jawiki]
+url = "https://github.com/tokuhirom/jawiki-kana-kanji-dict/releases/download/v2026.12.21.215743/SKK-JISYO.jawiki"
+type = "fixed"
+unpack = "file"
