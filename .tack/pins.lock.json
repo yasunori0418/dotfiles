@@ -24,6 +24,7 @@
     "skk-dict": "github:skk-dev/dict",
     "skk-jawiki": "https://github.com/tokuhirom/jawiki-kana-kanji-dict/releases/download/v2026.12.21.215743/SKK-JISYO.jawiki",
     "systems": "github:nix-systems/default",
+    "tack": "github:manic-systems/tack",
     "tirith": "github:sheeki03/tirith",
     "treefmt-nix": "github:numtide/treefmt-nix",
     "xremap-flake": "github:xremap/nix-flake",
@@ -265,6 +266,15 @@
     "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
     "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
     "lastModified": 1791244623,
+    "public": true
+  },
+  "tack": {
+    "type": "github",
+    "owner": "manic-systems",
+    "repo": "tack",
+    "rev": "1e4e4decf0a7ce63eaa5987d8d742f1f25155f05",
+    "narHash": "sha256-+gQDWkl4fR7eLwWRKIixNNaC0oUysghLT9Qp5DIqyHk=",
+    "lastModified": 1798094908,
     "public": true
   },
   "tirith": {

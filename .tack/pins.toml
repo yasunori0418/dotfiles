@@ -68,6 +68,10 @@ url = "github:nix-community/neovim-nightly-overlay"
 url = "github:nix-community/nix-index-database"
 follows = { nixpkgs = "nixpkgs" }
 
+[inputs.tack]
+url = "github:manic-systems/tack"
+omit_inputs = ["fenix"]
+
 [inputs.layat]
 url = "github:yasunori0418/layat"
 omit_inputs = ["haumea", "home-manager", "nix-darwin"]

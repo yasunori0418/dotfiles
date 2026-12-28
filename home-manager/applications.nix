@@ -20,6 +20,7 @@ let
   cryoflow = inputs.cryoflow.packages.${system}.default;
   arto = inputs.arto.packages.${system}.default;
   cclens = inputs.cclens.packages.${system}.default;
+  inherit (inputs.tack.packages.${system}) tack;
   nvimOverlay = inputs.neovim-nightly-overlay.packages.${system}.neovim;
   nordic-darker = pkgs.callPackage ./packages/nordic-darker.nix { };
   # with pkgs より let 束縛が優先されるため、codingSupportTools の textlint はこちらを指す。
@@ -73,6 +74,7 @@ in
     nix-output-monitor
     nix-search-cli
     nix-sweep
+    tack
     # keep-sorted end
   ];
 
