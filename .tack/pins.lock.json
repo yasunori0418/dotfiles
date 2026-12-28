@@ -132,9 +132,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "e05b268846553278ff4a10ab21686c80ccd9547a",
-    "narHash": "sha256-ch9pyThdDWHOs9VjXe6V+c+N6cGraKo5vWpSzxM32To=",
-    "lastModified": 1798366254,
+    "rev": "3162f22b2dec3fb49ae04d8b03f50a3cc251f086",
+    "narHash": "sha256-Fq6dx5k1qIfEomYQ8AI6b6bGb654LTu9h2vHEw7RZeE=",
+    "lastModified": 1798411770,
     "public": true
   },
   "layat": {
@@ -150,9 +150,9 @@
     "type": "github",
     "owner": "numtide",
     "repo": "llm-agents.nix",
-    "rev": "75f416d86b997f81c08f01bfe01e7e1779dbe3a3",
-    "narHash": "sha256-TNyKzkNd0JZeUOLl+Px3PTQFvI5KKiqtlVpTT4wb0Hs=",
-    "lastModified": 1798349279,
+    "rev": "9380e09375d8979d0f10c3f59be29fc4bc6ce946",
+    "narHash": "sha256-J2tTnOhIxEk021mAranxNY6mC247Y0NgMwEJjRXYt94=",
+    "lastModified": 1798431584,
     "public": true
   },
   "mac-app-util": {
@@ -168,12 +168,12 @@
     "type": "github",
     "owner": "mattpocock",
     "repo": "skills",
-    "rev": "c00d7366b32ef2322bdf338c32962d7599c189d9",
-    "narHash": "sha256-IGT0JCmz6BkzKH/Q0wk6eJq604C2dzI4tEoHjHcazJ4=",
-    "lastModified": 1798379924,
+    "rev": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
+    "narHash": "sha256-eypp4zpMWzfbE2vC3VZoNG/eOM4QcpPye50PMTPE6L4=",
+    "lastModified": 1798407219,
     "archive": {
-      "hash": "sha256-d3v/m2dw2aiGTZloIN6y8Hgjd3hUmoNJuypbJdKlOs4=",
-      "outHash": "sha256-oGEbwgmG23rB+iW7fzsPjY23nNXnrnp1fIcA15YSON8="
+      "hash": "sha256-gaAdtiaVouDf6BhFhmUWT/bOZx63ZgGGHbkIybJmO/M=",
+      "outHash": "sha256-if0zLyuJa6uI508MRI9uPCEmezTjsWNiH8zj4lJ9QDA="
     },
     "public": true
   },
@@ -181,9 +181,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "neovim-nightly-overlay",
-    "rev": "d5c0ce79dd6f5af82a506fde530b1d28a728a044",
-    "narHash": "sha256-a7issfmZFP/Ko1jxIYOUST3XLNqMfYnkpqDCqOyFlxM=",
-    "lastModified": 1798329759,
+    "rev": "6793fe5941eb7f1fd4638bdb437fa4132babb8d6",
+    "narHash": "sha256-tzVygiQCIjMCV3IproP2pAA4SFjntFf4Oay+DJmUtwY=",
+    "lastModified": 1798416172,
     "public": true
   },
   "nix-claude-code": {
@@ -199,9 +199,9 @@
     "type": "github",
     "owner": "nix-darwin",
     "repo": "nix-darwin",
-    "rev": "01dde221faa09bec1d8a34520c7dfba645eacb13",
-    "narHash": "sha256-OF24AGNBAzo46raRPbYagAlIXutoG8zq9kwn0zvukt0=",
-    "lastModified": 1798120042,
+    "rev": "2f904fcb274fc2a2e3b297779c995e099ec3375e",
+    "narHash": "sha256-A9vMSKKByiVxMSOTF5G2j41/QRfhVa3Vaa6WtvkOmMc=",
+    "lastModified": 1798434492,
     "public": true
   },
   "nix-index-database": {
@@ -235,9 +235,9 @@
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "90465a9eff07498f9617c2a97f2a048a421ea0e7",
-    "narHash": "sha256-A6OQcR0uixYqRPYj4NhukmyBaryzfQWWkq9LRHEUMyI=",
-    "lastModified": 1798067562,
+    "rev": "505a3d0ea1cff0c36bfe65abd7497257969d9071",
+    "narHash": "sha256-e0jogXX42wvpUDI79vi/0GgBs1K/xAJu6daHdp/55ac=",
+    "lastModified": 1798352416,
     "public": true
   },
   "skk-dict": {
@@ -281,12 +281,12 @@
     "type": "github",
     "owner": "sheeki03",
     "repo": "tirith",
-    "rev": "7bb5c073a245183f6c72d221c613a8d565090a75",
-    "narHash": "sha256-cx8+M5FnskiOJrUYmd2TcZK0EZqWJ43wi5o0+EYOGBI=",
-    "lastModified": 1798372317,
+    "rev": "47a9f6e17c267f133cf99bb2dc6a5335e54e25eb",
+    "narHash": "sha256-StD32kHUk8l18kezITdti4Vb5seBewAyF2PWy2ZGEbc=",
+    "lastModified": 1798432260,
     "archive": {
-      "hash": "sha256-K26FnfQh3rQy6xlPzP15s4pZuXHx8bkUgqMyD6Nzjxg=",
-      "outHash": "sha256-1Nh9hbIroRadu9sf92/REAyN1zh0TEKa/1saBBqXrlY="
+      "hash": "sha256-9JUh7moH4GBQnVOOQo3ySQ16sKWflwhLV+iQIwDdKXY=",
+      "outHash": "sha256-gcg7r7yqlBenaRKXlbh8IU05y5UJFCVksoohd09gFqo="
     },
     "public": true
   },
@@ -312,9 +312,9 @@
     "type": "github",
     "owner": "yasunori0418",
     "repo": "nur-packages",
-    "rev": "32b32746ee19a0070b7c87d04ec9ff3886d275c1",
-    "narHash": "sha256-b6EuD/v4sxCCDveTKHMe/G/eTzq7p7i9N2Zne6nu+mk=",
-    "lastModified": 1798387483,
+    "rev": "3eb596c8162dd0209d124f03b0d8b04a7020ca72",
+    "narHash": "sha256-HGe1I7ll175ROE+4Qtv7Qaz9GUOfip7PdG51wBlBfbU=",
+    "lastModified": 1798468359,
     "public": true
   },
   "yasunori-skills": {
