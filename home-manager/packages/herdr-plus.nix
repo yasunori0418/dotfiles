@@ -19,13 +19,13 @@
 
 buildGoModule {
   pname = "herdr-plus";
-  # flake input は default branch を追う（rev の pin は flake.lock）。
+  # tack の pin は default branch を追う（rev の固定は .tack/pins.lock.json）。
   # ここは upstream の herdr-plugin.toml の version に合わせた目安。
   version = "0.1.20";
 
   inherit src;
 
-  # go.sum 由来の vendor hash。`nix flake update herdr-plus` で go.sum が
+  # go.sum 由来の vendor hash。`tack update herdr-plus` で go.sum が
   # 変わるとここが合わなくなりビルドが落ちるので、
   # hash mismatch が出す `got:` の値へ差し替える。
   vendorHash = "sha256-im2gPhLarMf1w/8rhxbOe9EhUdvseffukT9tqU4EEXI=";

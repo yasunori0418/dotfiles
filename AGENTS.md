@@ -7,6 +7,16 @@ NixOS・nix-darwin・スタンドアロン Home Manager を 1 つの flake（`fl
 - **フォーマット**: `nix fmt`（treefmt 管理）
 - **make ターゲット一覧**: `make help`
 
+## 依存の管理（tack）
+
+依存は flake の `inputs` ではなく [tack](https://github.com/manic-systems/tack) で固定する（`flake.lock` は無い）。
+`flake.nix` が `.tack` を読み、従来どおり `inputs` という名前で各モジュールへ渡す。
+
+- 追加・変更は `.tack/pins.toml` を編集して `tack update <pin>`。引数なしの `tack update` は全 pin を更新する
+- 上流の開発依存は `[omit_inputs]` で除外する。上流が `imports` で評価するものは除外すると壊れる
+- `.tack/default.nix` は tack が生成する resolver なので編集しない。`tack update tack` で本体を更新し switch したあと、
+  新しい CLI で `tack init --resolver` を実行して版を揃える
+
 ## layat による設定ファイル配置
 
 `~/.claude/*`・`~/.config/*` などの配置は
@@ -38,7 +48,7 @@ make layat-rollback    P=<profile> # 直前の世代へロールバック（P �
 4. `make layat-dryrun` で差分を確かめ、`make layat-apply` で反映する
 
 同じ target を 2 つの profile に書くと `entries.nix` の assert で eval が止まる。
-`nix flake update yasunori-skills` のあとも `make layat-apply`（または `P=claude`）で反映する。
+`tack update yasunori-skills` のあとも `make layat-apply`（または `P=claude`）で反映する。
 
 ### `~/.claude/settings.json`
 

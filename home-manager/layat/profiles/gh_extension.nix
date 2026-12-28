@@ -21,7 +21,7 @@ let
     tag を持たない package は rev を使う（tag 指定時の rev は refs/tags/... になるため tag を優先）。
 
     ispinned = true は `gh extension upgrade` に store への書き込みを試させないため
-    （pinned な拡張は --force 無しでは upgrade されない）。更新は `nix flake update nixpkgs`。
+    （pinned な拡張は --force 無しでは upgrade されない）。更新は `tack update nixpkgs`。
     バイナリ拡張は実行時に更新チェックが走るので、通知は
     GH_NO_EXTENSION_UPDATE_NOTIFIER（home/.zsh/sync/extra_env.zsh）で止めている。
 

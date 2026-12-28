@@ -10,7 +10,7 @@ let
   # vimPlugins.nvim-treesitter-parsers から symlinkJoin で束ねる。
   # クエリは dpp 管理の nvim-treesitter checkout 側を使う
   # （hooks/treesitter.lua の initialize() が install_dir へ symlink）ため配置しない。
-  # パーサーの更新は `nix flake update nixpkgs` + switch。
+  # パーサーの更新は `tack update nixpkgs` + switch。
   nvimTreesitterParsers =
     parsers:
     pkgs.symlinkJoin {
@@ -78,9 +78,9 @@ in
       };
       # skkeleton の globalDictionaries が参照する SKK 辞書（skk-dev/dict のリポジトリ全体）。
       # どの辞書を使うかは nvim 側（lua/user/plugins/skkeleton.lua）で選ぶ。
-      # 更新は `nix flake update skk-dict` + `make layat-apply P=vim`。
+      # 更新は `tack update skk-dict` + `make layat-apply P=vim`。
       ".local/share/skk/dict".src = inputs.skk-dict;
-      # Wikipedia 日本語版由来の辞書（単体ファイル）。更新は flake.nix のタグを書き換える。
+      # Wikipedia 日本語版由来の辞書（単体ファイル）。更新は .tack/pins.toml のタグを書き換える。
       ".local/share/skk/SKK-JISYO.jawiki".src = inputs.skk-jawiki;
     };
   MacOS = { };

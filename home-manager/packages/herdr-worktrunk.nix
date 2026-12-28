@@ -16,7 +16,7 @@
 
 stdenvNoCC.mkDerivation {
   pname = "herdr-worktrunk";
-  # flake input は default branch を追う（rev の pin は flake.lock）。
+  # tack の pin は default branch を追う（rev の固定は .tack/pins.lock.json）。
   # ここは upstream の最新リリースタグに合わせた目安。
   version = "0.5.0";
 

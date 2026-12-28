@@ -7,7 +7,7 @@
   `${CLAUDE_PLUGIN_ROOT}/hooks/<name>/main.sh` を layat が配置する
   `$HOME/.claude/hooks/<name>/main.sh`（layat/claude-hook-subpaths.nix）へ
   読み替えてマージする。定義を手で写さないので、skills 側の matcher 変更に
-  flake update だけで追随できる。
+  tack update だけで追随できる。
 
   以前は cchook（YAML → hook JSON の変換レイヤ）に全 event を集約していたが、
   cchook は PermissionRequest で「無出力 = ユーザーに委ねる」を表現できず
@@ -17,7 +17,7 @@
   （該当しなければ無出力・exit 0）で書かれているので、settings.json へ直接登録する。
 
   plugin の読み替え先は store path ではなく layat の symlink にする。settings.json は
-  copy（place-once）配置のため、store hash を直書きすると flake update のたびに
+  copy（place-once）配置のため、store hash を直書きすると tack update のたびに
   recopy しないと古い store path を指し続けるが、symlink 先は layat apply が追随する。
 */
 {

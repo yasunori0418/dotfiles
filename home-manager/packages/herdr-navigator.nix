@@ -18,13 +18,13 @@
 
 rustPlatform.buildRustPackage {
   pname = "herdr-navigator";
-  # flake input は default branch を追う（rev の pin は flake.lock）。
+  # tack の pin は default branch を追う（rev の固定は .tack/pins.lock.json）。
   # ここは upstream の Cargo.toml の version に合わせた目安。
   version = "0.3.6";
 
   inherit src;
 
-  # Cargo.lock 由来の vendor hash。`nix flake update herdr-navigator` で
+  # Cargo.lock 由来の vendor hash。`tack update herdr-navigator` で
   # Cargo.lock が変わるとここが合わなくなりビルドが落ちるので、
   # hash mismatch が出す `got:` の値へ差し替える。
   cargoHash = "sha256-1fvQ8hyarP1WQwqIRvqKCkttwAMj3wGieue91/VNll8=";
