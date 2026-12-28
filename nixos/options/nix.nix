@@ -24,6 +24,7 @@
         "https://ryoppippi.cachix.org"
         "https://arto.cachix.org"
         "https://cclens.cachix.org"
+        "https://cache.manic.systems"
       ];
       trusted-substituters = [
         "https://cache.nixos.org/"
@@ -34,6 +35,7 @@
         "https://ryoppippi.cachix.org"
         "https://arto.cachix.org"
         "https://cclens.cachix.org"
+        "https://cache.manic.systems"
       ];
       trusted-public-keys = [
         "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY="
@@ -44,6 +46,7 @@
         "ryoppippi.cachix.org-1:b2LbtWNvJeL/qb1B6TYOMK+apaCps4SCbzlPRfSQIms="
         "arto.cachix.org-1:yaH0JQomRJTosIcTh2xZPKBEny41D7h6QUePYQzWYqc="
         "cclens.cachix.org-1:0QUNU6PuVyf+yXOvg3n1rd3FksBoB3s3/Jty50iKRNQ="
+        "cache.manic.systems-1:s6OZanN8Us8vRi0jVivP3qlMn0cYHBjBALKrNe5nH8s="
       ];
       trusted-users = [
         "@wheel"
