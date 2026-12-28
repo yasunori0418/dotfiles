@@ -145,6 +145,8 @@ let
     promptSuggestionEnabled = false;
     showClearContextOnPlanAccept = true;
     askUserQuestionTimeout = "never";
+    # Remote Control 等へ転送されるダイアログ（AskUserQuestion 以外）が既定 5 分で閉じるのを防ぐ。
+    dialogExpiry = "never";
     tui = "default";
     skipWorkflowUsageWarning = true;
     editorMode = "vim";
