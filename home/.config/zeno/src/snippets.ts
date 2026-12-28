@@ -67,4 +67,13 @@ export const define: Snippet[] = [
       lbuffer: "^nix flake update$",
     },
   },
+  {
+    // 匿名だと GitHub API の rate limit に達しやすい。tack に --access-tokens 相当は無いので環境変数で渡す。
+    name: "tack with GitHub auth",
+    keyword: "tack",
+    snippet: 'GH_TOKEN="$(gh auth token)" tack',
+    context: {
+      lbuffer: "^tack$",
+    },
+  },
 ];
