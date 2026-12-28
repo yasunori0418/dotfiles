@@ -5,7 +5,8 @@ treefmt-nix = "treefmt-nix"
 names = ["flake-compat", "git-hooks", "namaka", "nix-github-actions"]
 
 [inputs.nixpkgs]
-url = "github:NixOS/nixpkgs?rev=1e69be93f90631933f1b6cb823bc985c152d2575"
+url = "github:NixOS/nixpkgs/nixpkgs-unstable"
+frozen = "1e69be93f90631933f1b6cb823bc985c152d2575"
 
 [inputs.nixpkgs-stable]
 url = "github:NixOS/nixpkgs/nixos-26.05"

@@ -19,7 +19,7 @@
     "nix-darwin": "github:nix-darwin/nix-darwin",
     "nix-index-database": "github:nix-community/nix-index-database",
     "nixos-hardware": "github:NixOS/nixos-hardware/master",
-    "nixpkgs": "github:NixOS/nixpkgs?rev=1e69be93f90631933f1b6cb823bc985c152d2575",
+    "nixpkgs": "github:NixOS/nixpkgs/nixpkgs-unstable",
     "nixpkgs-stable": "github:NixOS/nixpkgs/nixos-26.05",
     "skk-dict": "github:skk-dev/dict",
     "skk-jawiki": "https://github.com/tokuhirom/jawiki-kana-kanji-dict/releases/download/v2026.12.21.215743/SKK-JISYO.jawiki",
