@@ -281,12 +281,12 @@
     "type": "github",
     "owner": "sheeki03",
     "repo": "tirith",
-    "rev": "1078c20e185e3b6daadadde7c268431a7c72538c",
-    "narHash": "sha256-f1fEDHjmQhjXsTmUxZIsdP8bwXZIG4YmxtQ7tKU2IVg=",
-    "lastModified": 1798513150,
+    "rev": "57c82e6d001a1d0834360a53d4fe533d01751224",
+    "narHash": "sha256-8sKzE+0JrzBMkHYv+qwB8YmGrnZ6fJ9tWTXZuQe7cIg=",
+    "lastModified": 1798554582,
     "archive": {
-      "hash": "sha256-1ah1UKR9B2PaDXvUcwPdLCbYeLy+vMnX6JOo6esRwNQ=",
-      "outHash": "sha256-IlHl3V2UYY0bviuvLkvqZNNi/X1IyoIFSTJ2LN2ehbs="
+      "hash": "sha256-rluvxxP8m/PK6/9/wbdG/X3Swbys35vy7wb5o71FpJE=",
+      "outHash": "sha256-dL/42Jef2eRd98siemwD9C113pwGiklia6Suk3iE67Y="
     },
     "public": true
   },
@@ -312,9 +312,9 @@
     "type": "github",
     "owner": "yasunori0418",
     "repo": "nur-packages",
-    "rev": "2936a46e31cb2e06a3477a80efb501ffca1dc049",
-    "narHash": "sha256-v9sx/Cw0pz0s27grGYQMxV6ooUbu9qpydldKJCxvxTA=",
-    "lastModified": 1798537609,
+    "rev": "5b2ba502e73afcf5a20fcbd8989e4ae49e07ed75",
+    "narHash": "sha256-pQT7nNg2kSVevj2zQNL1PhT8aKPJlQiRIEnrFWne4/c=",
+    "lastModified": 1798554575,
     "public": true
   },
   "yasunori-skills": {
