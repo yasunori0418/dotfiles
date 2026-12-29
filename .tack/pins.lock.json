@@ -132,27 +132,27 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "3162f22b2dec3fb49ae04d8b03f50a3cc251f086",
-    "narHash": "sha256-Fq6dx5k1qIfEomYQ8AI6b6bGb654LTu9h2vHEw7RZeE=",
-    "lastModified": 1798411770,
+    "rev": "eb92f53d53ba13dfb5066c8441e845a808005fd5",
+    "narHash": "sha256-3JEi7V0iguDOFAt252uRymEme2RdtOt9zOkLywt3ktw=",
+    "lastModified": 1798514847,
     "public": true
   },
   "layat": {
     "type": "github",
     "owner": "yasunori0418",
     "repo": "layat",
-    "rev": "16e2c3892659e5fce318599bbe61b7d1563cae30",
-    "narHash": "sha256-+yrkx8a0GOOcibPAf+hJ4V83MOeI2VMi/qNZgKBzrzw=",
-    "lastModified": 1796481363,
+    "rev": "3be6df1c9e2e4e4e285dd029d419e0b8704775f6",
+    "narHash": "sha256-qrPdx1NGEevvbhN0HfJXLYfDlAhNGbaW2tyROUrtNwQ=",
+    "lastModified": 1798541451,
     "public": true
   },
   "llm-agents-nix": {
     "type": "github",
     "owner": "numtide",
     "repo": "llm-agents.nix",
-    "rev": "9380e09375d8979d0f10c3f59be29fc4bc6ce946",
-    "narHash": "sha256-J2tTnOhIxEk021mAranxNY6mC247Y0NgMwEJjRXYt94=",
-    "lastModified": 1798431584,
+    "rev": "22ff4c1823e70eab4fa84be7f6c0ad61d11d38ee",
+    "narHash": "sha256-lQQpjU4GsiFj+jsCiTn3hmOQe3ViYuB/1702+7zBO0g=",
+    "lastModified": 1798526466,
     "public": true
   },
   "mac-app-util": {
@@ -168,12 +168,12 @@
     "type": "github",
     "owner": "mattpocock",
     "repo": "skills",
-    "rev": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
-    "narHash": "sha256-eypp4zpMWzfbE2vC3VZoNG/eOM4QcpPye50PMTPE6L4=",
-    "lastModified": 1798407219,
+    "rev": "558baad362af1352fb24c7998d758ba15ed8d581",
+    "narHash": "sha256-pMzH5b/Cli220SwAfGRBClUT2EsShgoivC1O+0XPbrA=",
+    "lastModified": 1798474392,
     "archive": {
-      "hash": "sha256-gaAdtiaVouDf6BhFhmUWT/bOZx63ZgGGHbkIybJmO/M=",
-      "outHash": "sha256-if0zLyuJa6uI508MRI9uPCEmezTjsWNiH8zj4lJ9QDA="
+      "hash": "sha256-UnjZZefQfTdB5CTKWfqlmTUsaz3asF4OQaK8X6QNsZI=",
+      "outHash": "sha256-j1gdvsyt5huZAy6W1zUiyMAxN+Eg7EcOE4ScTnKfNU4="
     },
     "public": true
   },
@@ -181,9 +181,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "neovim-nightly-overlay",
-    "rev": "6793fe5941eb7f1fd4638bdb437fa4132babb8d6",
-    "narHash": "sha256-tzVygiQCIjMCV3IproP2pAA4SFjntFf4Oay+DJmUtwY=",
-    "lastModified": 1798416172,
+    "rev": "966f4d206a4a8ede20c54194a44c49fb4d4a2f2e",
+    "narHash": "sha256-aCHwbmH5aVq5xyVZQBAptHmuTgWldGhUBDXQl6Zo9g0=",
+    "lastModified": 1798502564,
     "public": true
   },
   "nix-claude-code": {
@@ -217,9 +217,9 @@
     "type": "github",
     "owner": "NixOS",
     "repo": "nixos-hardware",
-    "rev": "c9ac4ad6463f8ad06d145ba850c41260a1048df6",
-    "narHash": "sha256-mMkFI51qykggKq8Ad/dP+o3ezpJrFj6h3aGl+RGw6tU=",
-    "lastModified": 1798301337,
+    "rev": "d53962be76d4a0852b24401eb6c65904cfb3b7fb",
+    "narHash": "sha256-NdaCwYweILoRB5oQ0moIzKQt8jEG8iz5RITKekndzqk=",
+    "lastModified": 1798530607,
     "public": true
   },
   "nixpkgs": {
@@ -281,12 +281,12 @@
     "type": "github",
     "owner": "sheeki03",
     "repo": "tirith",
-    "rev": "47a9f6e17c267f133cf99bb2dc6a5335e54e25eb",
-    "narHash": "sha256-StD32kHUk8l18kezITdti4Vb5seBewAyF2PWy2ZGEbc=",
-    "lastModified": 1798432260,
+    "rev": "1078c20e185e3b6daadadde7c268431a7c72538c",
+    "narHash": "sha256-f1fEDHjmQhjXsTmUxZIsdP8bwXZIG4YmxtQ7tKU2IVg=",
+    "lastModified": 1798513150,
     "archive": {
-      "hash": "sha256-9JUh7moH4GBQnVOOQo3ySQ16sKWflwhLV+iQIwDdKXY=",
-      "outHash": "sha256-gcg7r7yqlBenaRKXlbh8IU05y5UJFCVksoohd09gFqo="
+      "hash": "sha256-1ah1UKR9B2PaDXvUcwPdLCbYeLy+vMnX6JOo6esRwNQ=",
+      "outHash": "sha256-IlHl3V2UYY0bviuvLkvqZNNi/X1IyoIFSTJ2LN2ehbs="
     },
     "public": true
   },
@@ -312,9 +312,9 @@
     "type": "github",
     "owner": "yasunori0418",
     "repo": "nur-packages",
-    "rev": "3eb596c8162dd0209d124f03b0d8b04a7020ca72",
-    "narHash": "sha256-HGe1I7ll175ROE+4Qtv7Qaz9GUOfip7PdG51wBlBfbU=",
-    "lastModified": 1798468359,
+    "rev": "2936a46e31cb2e06a3477a80efb501ffca1dc049",
+    "narHash": "sha256-v9sx/Cw0pz0s27grGYQMxV6ooUbu9qpydldKJCxvxTA=",
+    "lastModified": 1798537609,
     "public": true
   },
   "yasunori-skills": {
