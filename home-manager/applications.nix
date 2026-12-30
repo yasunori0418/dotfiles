@@ -285,6 +285,7 @@ in
       nwg-displays
       pavucontrol
       rofi-power-menu
+      seahorse
       showmethekey
       slack
       slurp
