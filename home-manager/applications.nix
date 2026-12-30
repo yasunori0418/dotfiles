@@ -20,6 +20,7 @@ let
   cryoflow = inputs.cryoflow.packages.${system}.default;
   arto = inputs.arto.packages.${system}.default;
   cclens = inputs.cclens.packages.${system}.default;
+  pixelrow = inputs.pixelrow.packages.${system}.default;
   inherit (inputs.tack.packages.${system}) tack;
   nvimOverlay = inputs.neovim-nightly-overlay.packages.${system}.neovim;
   nordic-darker = pkgs.callPackage ./packages/nordic-darker.nix { };
@@ -245,6 +246,7 @@ in
       # keep-sorted start
       arto
       drawio
+      pixelrow
       postman
       # keep-sorted end
     ]

@@ -62,6 +62,9 @@ url = "github:arto-app/Arto"
 [inputs.cclens]
 url = "git+https://github.com/lambdalisue/cclens?ref=refs/tags/v0.5.0&shallow=1"
 
+[inputs.pixelrow]
+url = "github:v420v/pixelrow"
+
 [inputs.neovim-nightly-overlay]
 url = "github:nix-community/neovim-nightly-overlay"
 

@@ -21,6 +21,7 @@
     "nixos-hardware": "github:NixOS/nixos-hardware/master",
     "nixpkgs": "github:NixOS/nixpkgs/nixpkgs-unstable",
     "nixpkgs-stable": "github:NixOS/nixpkgs/nixos-26.05",
+    "pixelrow": "github:v420v/pixelrow",
     "skk-dict": "github:skk-dev/dict",
     "skk-jawiki": "https://github.com/tokuhirom/jawiki-kana-kanji-dict/releases/download/v2026.12.21.215743/SKK-JISYO.jawiki",
     "systems": "github:nix-systems/default",
@@ -238,6 +239,15 @@
     "rev": "505a3d0ea1cff0c36bfe65abd7497257969d9071",
     "narHash": "sha256-e0jogXX42wvpUDI79vi/0GgBs1K/xAJu6daHdp/55ac=",
     "lastModified": 1798352416,
+    "public": true
+  },
+  "pixelrow": {
+    "type": "github",
+    "owner": "v420v",
+    "repo": "pixelrow",
+    "rev": "db97308c2ca2ad8f2a088b9c66ab647009e30523",
+    "narHash": "sha256-TvkCKw4nN0ARze2wHrG+zaiZp8vDW4fTe1E+3TJ2Q4w=",
+    "lastModified": 1798596370,
     "public": true
   },
   "skk-dict": {
