@@ -35,6 +35,7 @@
         ../options/services/tlp.nix
         ../options/services/displayManager/ly.nix
         ../options/services/resolved.nix
+        ../options/services/gnome-keyring.nix
         ../options/services/logind.nix
       ];
 
