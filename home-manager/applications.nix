@@ -281,6 +281,7 @@ in
       gthumb
       kdePackages.okular
       kooha
+      libsecret
       nwg-displays
       pavucontrol
       rofi-power-menu
