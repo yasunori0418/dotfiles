@@ -58,6 +58,7 @@ let
         # 副作用が無いため、個別に allow して親セッションの停滞を防ぐ。
         # パスは nix store 直結なので store hash を含まない glob で書く。
         "Bash(bash */lane-ops/scripts/send_instruction.sh *)"
+        "Bash(python3 */review-converge/scripts/converge_state.py *)"
         "Edit"
         "ExitPlanMode"
         "Glob"
