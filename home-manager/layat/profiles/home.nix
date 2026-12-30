@@ -60,6 +60,7 @@
       "laminate"
       "leaf"
       "ov"
+      "pixelrow/config.toml"
       "sheldon"
       "shellcheckrc"
       "sqls"
