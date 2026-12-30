@@ -91,9 +91,6 @@
     ".docker/config.json".src = mkRootRelativeSymlink "${homeDir}/.docker/linux_config.json";
     ".config/alacritty/os.toml".src = mkRootRelativeSymlink "${xdgConfigHome}/alacritty/linux.toml";
   }
-  // homeMap [
-    ".pam_environment"
-  ]
   // xdgConfigMap [
     # keep-sorted start
     "Code/User/settings.json"
