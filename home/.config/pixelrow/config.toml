@@ -78,3 +78,8 @@
 # pg_dump = "/opt/homebrew/opt/libpq/bin/pg_dump"
 # psql = "/opt/homebrew/opt/libpq/bin/psql"
 # sqlite3 = "/opt/homebrew/opt/sqlite/bin/sqlite3"
+
+[connections.cclens]
+kind = "sqlite"
+path = "~/.cache/cclens/cclens.db"
+readonly = true
