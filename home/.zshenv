@@ -28,7 +28,6 @@ export DOCKER_HOST
 
 # ssh-agent
 [[ $(uname -s) = 'Linux' ]] && \
-    export SSH_AUTH_SOCK="${XDG_RUNTIME_DIR}/ssh-agent.socket" && \
-    export SSH_AGENT_PID="$(pidof ssh-agent)"
+    export SSH_AUTH_SOCK="${XDG_RUNTIME_DIR}/gcr/ssh"
 
 export PATH

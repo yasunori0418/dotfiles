@@ -1,11 +1,7 @@
 { lib, ... }:
 {
-  services.gnome = {
-    gnome-keyring.enable = true;
-    # gnome-keyring に連動して既定で有効になり、SSH_AUTH_SOCK を
-    # 自前の ssh-agent (options/systemd/ssh-agent.nix) から奪うため無効にする
-    gcr-ssh-agent.enable = false;
-  };
+  # gcr-ssh-agent も連動して有効になる。ソケットは home/.zshenv の SSH_AUTH_SOCK で指す
+  services.gnome.gnome-keyring.enable = true;
 
   # passwd でのパスワード変更をキーリングにも反映し、次回ログインの自動解錠を保つ
   security.pam.services.passwd = {

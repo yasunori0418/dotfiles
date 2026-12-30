@@ -42,7 +42,6 @@
       systemd = [
         ../options/systemd/system-conf.nix
         # ../options/systemd/polkit-kde-agent.nix
-        ../options/systemd/ssh-agent.nix
         ../options/systemd/clipcatd.nix
         ../options/systemd/initial-dotfiles.nix
       ];
