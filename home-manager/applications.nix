@@ -93,6 +93,7 @@ in
       git-credential-oauth
       git-lfs
       gnumake
+      gnupg
       leaf-markdown-viewer
       lefthook
       # lemonade
@@ -113,6 +114,7 @@ in
       unar
       unzip
       usql
+      wget
       zip
       # keep-sorted end
     ]
