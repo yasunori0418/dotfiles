@@ -1,0 +1,80 @@
+# Connections of PixelRow.
+# Each [connections.<name>] table is one connection. Quote names with spaces: [connections."My DB"].
+# Connections are made with the + button of the sidebar, which keeps their passwords in the password store of the system. They can also be written here, as below.
+
+# The language of the app: "en" or "ja". Without it, the app follows the language of the system.
+# It goes here, above the first table.
+# language = "ja"
+
+# The colors of the app: "light", "dark" or "system". Without it, the app follows the system.
+# It goes above the first table too.
+# theme = "dark"
+
+# The app opens the tabs of the last time again, and keeps them, with the text of their queries, in tabs.json to do so.
+# false keeps none, and removes that file.
+# restore_tabs = false
+
+# [connections.local]
+# kind = "postgres"        # or "mysql", "mariadb", "tidb", "cockroach", "redis" or "sqlite"
+# host = "127.0.0.1"
+# port = 5432
+# user = "postgres"
+# A password written here makes the app read this file only while it is readable by you alone (chmod 600).
+# database = "postgres"
+
+# A database that only an SSH server reaches: host is the database as that server sees it.
+# The server's host key must already be known: connect to it once with ssh in a terminal.
+# [connections.production]
+# host = "db.internal"
+# user = "app"
+# database = "app"
+#
+# [connections.production.ssh]
+# host = "bastion.example.com"
+# user = "me"
+# port = 22
+# key = "~/.ssh/id_ed25519"
+
+# Redis: database is the number of one of its databases, and a password alone is enough where the server has no users.
+# [connections.cache]
+# kind = "redis"
+# host = "127.0.0.1"
+# database = "0"
+
+# A SQLite database is a file, named by path in place of host. A path that does not start at / or ~ starts at this file's folder.
+# [connections.notes]
+# kind = "sqlite"
+# path = "~/Documents/notes.db"
+
+# A color to tell a connection apart wherever it shows, and readonly to keep the app from writing to it.
+# [connections.production]
+# color = "#dc2626"
+# readonly = true
+
+# A space to keep the connections of a project together: the sidebar shows one space at a time, and a sideways swipe goes to the next.
+# [connections.production]
+# space = "Side Project"
+
+# A color for a space, which tints the sidebar and the bars while it shows, or several for a gradient through them.
+# [spaces."Side Project"]
+# color = "#2f9461"
+# colors = ["#2f9461", "#4a6fe3"]
+
+# Anything else the driver takes when it connects goes in options, under the driver's own names.
+# PostgreSQL: its connection parameters (sslmode, sslrootcert, connect_timeout, …) and settings (search_path, statement_timeout, …).
+# MySQL, MariaDB and TiDB: the parameters of their Go driver (tls, charset, timeout, …), and ssl-ca, ssl-cert and ssl-key for certificate files.
+# SQLite: its PRAGMAs (foreign_keys, busy_timeout, …).
+# Redis: tls ("true", or "skip-verify" to encrypt without checking the certificate).
+# [connections.production.options]
+# sslmode = "verify-full"
+# sslrootcert = "~/certs/ca.pem"
+
+# Where the programs that dump and that run SQL files are, when the app does not find them by itself.
+# [tools]
+# mysqldump = "/opt/homebrew/opt/mysql-client/bin/mysqldump"
+# mysql = "/opt/homebrew/opt/mysql-client/bin/mysql"
+# mariadb-dump = "/opt/homebrew/opt/mariadb/bin/mariadb-dump"
+# mariadb = "/opt/homebrew/opt/mariadb/bin/mariadb"
+# pg_dump = "/opt/homebrew/opt/libpq/bin/pg_dump"
+# psql = "/opt/homebrew/opt/libpq/bin/psql"
+# sqlite3 = "/opt/homebrew/opt/sqlite/bin/sqlite3"
