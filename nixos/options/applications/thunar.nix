@@ -19,4 +19,9 @@
     gvfs.enable = true; # Mount, trash, and other functionalities
     tumbler.enable = true; # Thumbnail support for images
   };
+
+  # ブート時の home-manager activation は dconf load を一時的な D-Bus セッションで実行し、
+  # そこで gvfsd が起動する。XDG_RUNTIME_DIR が無いため gvfsd-fuse は ~/.gvfs にマウントし、
+  # 直後のバス終了で SEGV して死んだマウントが残り、thunar がホームを開くたびにエラーになる。
+  systemd.services.home-manager-yasunori.environment.GVFS_DISABLE_FUSE = "1";
 }
