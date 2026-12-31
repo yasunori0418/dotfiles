@@ -1,0 +1,11 @@
+name = "mitodoke"
+description = "要件からテストケースまでの品質判断を追跡する品質支援 CLI"
+group = "yasunori0418"
+working_dir = "~/src/github.com/yasunori0418/mitodoke"
+
+[[tabs]]
+name = "shell"
+
+[[tabs]]
+name = "claude"
+command = "claude --name mitodoke"
