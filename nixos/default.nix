@@ -10,5 +10,5 @@
     inherit inputs;
     inherit (inputs) nixos-hardware xremap-flake;
   };
-  modules = [ ./${profileName} ];
+  modules = [ ../hosts/nixos/${profileName} ];
 }

@@ -8,7 +8,7 @@
   inherit system;
   specialArgs = { inherit inputs; };
   modules = [
-    ./${profileName}
+    ../hosts/darwin/${profileName}
     inputs.mac-app-util.darwinModules.default
     inputs.home-manager.darwinModules.home-manager
     ./home-manager.nix

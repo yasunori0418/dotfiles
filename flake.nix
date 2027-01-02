@@ -96,20 +96,20 @@
               in
               {
                 yasunori-laptop = nixosSystem (nixosArgs {
-                  profileName = "ThinkPadE14Gen2";
+                  profileName = "yasunori-laptop";
                   inherit system;
                 });
                 yasunori-laptop2 = nixosSystem (nixosArgs {
-                  profileName = "ThinkPadP14sGen6";
+                  profileName = "yasunori-laptop2";
                   inherit system;
                 });
                 yasunori-desktop = nixosSystem (nixosArgs {
-                  profileName = "Desktop";
+                  profileName = "yasunori-desktop";
                   inherit system;
                 });
                 iso = nixosSystem {
                   inherit system;
-                  modules = [ ./nixos/iso ];
+                  modules = [ ./hosts/nixos/iso ];
                 };
               };
 
@@ -139,7 +139,7 @@
               in
               {
                 LGPM-0151 = darwinSystem (darwinArgs {
-                  profileName = "lg-darwin";
+                  profileName = "LGPM-0151";
                   inherit system;
                 });
               };
