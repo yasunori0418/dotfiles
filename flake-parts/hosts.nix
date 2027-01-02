@@ -4,12 +4,6 @@
 # flake の属性名になり、`nixos-rebuild` / `darwin-rebuild` の `--flake .` はこの名前を
 # 実機のホスト名で引く。system は各ホストが nixpkgs.hostPlatform で宣言する。
 
-# The importApply argument. Use this to reference things defined locally,
-# as opposed to the flake where this is imported.
-localFlake:
-
-# Regular module arguments; self, inputs, etc all reference the final user flake,
-# where this module was imported.
 { inputs, lib, ... }:
 let
   hostsIn =

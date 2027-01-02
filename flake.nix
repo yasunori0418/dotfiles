@@ -48,34 +48,15 @@
         };
       };
     in
-    inputs.flake-parts.lib.mkFlake { inherit inputs; } (
-      { withSystem, flake-parts-lib, ... }:
-      let
-        # ref: https://flake.parts/dogfood-a-reusable-module.html?highlight=imports#example-with-importapply
-        importApply =
-          nixPath:
-          let
-            inherit (flake-parts-lib) importApply;
-          in
-          importApply nixPath { inherit withSystem; };
-      in
-      {
-        imports =
-          let
-            treefmt.default = importApply ./flake-parts/treefmt.nix;
-            devshell.default = importApply ./flake-parts/devshell.nix;
-            layat.default = importApply ./flake-parts/layat.nix;
-            hosts.default = importApply ./flake-parts/hosts.nix;
-          in
-          [
-            inputs.treefmt-nix.flakeModule
-            inputs.layat.flakeModules.default
-            treefmt.default
-            devshell.default
-            layat.default
-            hosts.default
-          ];
-        systems = import inputs.systems;
-      }
-    );
+    inputs.flake-parts.lib.mkFlake { inherit inputs; } {
+      imports = [
+        inputs.treefmt-nix.flakeModule
+        inputs.layat.flakeModules.default
+        ./flake-parts/treefmt.nix
+        ./flake-parts/devshell.nix
+        ./flake-parts/layat.nix
+        ./flake-parts/hosts.nix
+      ];
+      systems = import inputs.systems;
+    };
 }
