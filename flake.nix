@@ -65,6 +65,7 @@
             treefmt.default = importApply ./flake-parts/treefmt.nix;
             devshell.default = importApply ./flake-parts/devshell.nix;
             layat.default = importApply ./flake-parts/layat.nix;
+            hosts.default = importApply ./flake-parts/hosts.nix;
           in
           [
             inputs.treefmt-nix.flakeModule
@@ -72,79 +73,9 @@
             treefmt.default
             devshell.default
             layat.default
+            hosts.default
           ];
         systems = import inputs.systems;
-        flake =
-          let
-            args =
-              targetSystem:
-              let
-                f =
-                  { profileName, system }:
-                  import ./${targetSystem} {
-                    inherit inputs profileName system;
-                  };
-              in
-              f;
-          in
-          {
-            nixosConfigurations =
-              let
-                inherit (inputs.nixpkgs.lib) nixosSystem;
-                nixosArgs = args "nixos";
-                system = "x86_64-linux";
-              in
-              {
-                yasunori-laptop = nixosSystem (nixosArgs {
-                  profileName = "yasunori-laptop";
-                  inherit system;
-                });
-                yasunori-laptop2 = nixosSystem (nixosArgs {
-                  profileName = "yasunori-laptop2";
-                  inherit system;
-                });
-                yasunori-desktop = nixosSystem (nixosArgs {
-                  profileName = "yasunori-desktop";
-                  inherit system;
-                });
-                iso = nixosSystem {
-                  inherit system;
-                  modules = [ ./hosts/nixos/iso ];
-                };
-              };
-
-            homeConfigurations =
-              let
-                mkHome =
-                  system: module:
-                  inputs.home-manager.lib.homeManagerConfiguration {
-                    pkgs = import inputs.nixpkgs {
-                      inherit system;
-                      config.allowUnfree = true;
-                    };
-                    extraSpecialArgs = { inherit inputs; };
-                    modules = import ./home-manager/common.nix inputs module;
-                  };
-              in
-              {
-                linux = mkHome "x86_64-linux" ./home-manager/linux;
-                macos = mkHome "aarch64-darwin" ./home-manager/macos;
-              };
-
-            darwinConfigurations =
-              let
-                inherit (inputs.nix-darwin.lib) darwinSystem;
-                darwinArgs = args "nix-darwin";
-                system = "aarch64-darwin";
-              in
-              {
-                LGPM-0151 = darwinSystem (darwinArgs {
-                  profileName = "LGPM-0151";
-                  inherit system;
-                });
-              };
-
-          };
       }
     );
 }

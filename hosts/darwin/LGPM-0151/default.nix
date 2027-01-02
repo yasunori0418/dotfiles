@@ -1,5 +1,7 @@
 { pkgs, ... }:
 {
+  nixpkgs.hostPlatform = "aarch64-darwin";
+
   imports =
     let
       name = "taiki.watanabe";

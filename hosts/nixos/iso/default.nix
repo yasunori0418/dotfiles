@@ -4,6 +4,7 @@
   ...
 }:
 {
+  nixpkgs.hostPlatform = "x86_64-linux";
 
   imports = [
     (import ../../../nixos/options/networking.nix {
