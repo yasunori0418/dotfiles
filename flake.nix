@@ -65,6 +65,7 @@
             treefmt.default = importApply ./flake-parts/treefmt.nix;
             devshell.default = importApply ./flake-parts/devshell.nix;
             layat.default = importApply ./flake-parts/layat.nix;
+            hosts.default = importApply ./flake-parts/hosts.nix;
           in
           [
             inputs.treefmt-nix.flakeModule
@@ -72,77 +73,9 @@
             treefmt.default
             devshell.default
             layat.default
+            hosts.default
           ];
         systems = import inputs.systems;
-        flake =
-          let
-            args =
-              targetSystem:
-              let
-                f =
-                  { profileName, system }:
-                  import ./${targetSystem} {
-                    inherit inputs profileName system;
-                  };
-              in
-              f;
-          in
-          {
-            nixosConfigurations =
-              let
-                inherit (inputs.nixpkgs.lib) nixosSystem;
-                nixosArgs = args "nixos";
-                system = "x86_64-linux";
-              in
-              {
-                yasunori-laptop = nixosSystem (nixosArgs {
-                  profileName = "ThinkPadE14Gen2";
-                  inherit system;
-                });
-                yasunori-laptop2 = nixosSystem (nixosArgs {
-                  profileName = "ThinkPadP14sGen6";
-                  inherit system;
-                });
-                yasunori-desktop = nixosSystem (nixosArgs {
-                  profileName = "Desktop";
-                  inherit system;
-                });
-                iso = nixosSystem {
-                  inherit system;
-                  modules = [ ./nixos/iso ];
-                };
-              };
-
-            homeConfigurations =
-              let
-                inherit (inputs.home-manager.lib) homeManagerConfiguration;
-                hmArgs = args "home-manager";
-              in
-              {
-                linux = homeManagerConfiguration (hmArgs {
-                  profileName = "linux";
-                  system = "x86_64-linux";
-                });
-                macos = homeManagerConfiguration (hmArgs {
-                  profileName = "macos";
-                  system = "aarch64-darwin";
-                });
-              };
-
-            darwinConfigurations =
-              let
-                inherit (inputs.nix-darwin.lib) darwinSystem;
-                darwinArgs = args "nix-darwin";
-                system = "aarch64-darwin";
-              in
-              {
-                LGPM-0151 = darwinSystem (darwinArgs {
-                  profileName = "lg-darwin";
-                  inherit system;
-                });
-              };
-
-          };
       }
     );
 }

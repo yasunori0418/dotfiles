@@ -17,6 +17,17 @@ NixOS・nix-darwin・スタンドアロン Home Manager を 1 つの flake（`fl
 - `.tack/default.nix` は tack が生成する resolver なので編集しない。`tack update tack` で本体を更新し switch したあと、
   新しい CLI で `tack init --resolver` を実行して版を揃える
 
+## ホストの定義
+
+`hosts/<class>/<ホスト名>/`（class は `nixos` / `darwin`）の各ディレクトリが 1 つのシステム構成になる。
+`flake-parts/hosts.nix` が readDir で列挙するので、ホストを足すときに flake 側の編集は要らない。
+
+- ディレクトリ名は実機のホスト名と揃える（`--flake .` がこの名前で構成を引く）
+- `nixpkgs.hostPlatform` をホスト側で宣言する
+- NixOS で Home Manager を使うホストは `nixos/home-manager.nix` を import する（darwin は全ホストに入る）
+- `hosts/<class>/` 直下のディレクトリはすべてホストとして扱われる。共有モジュールは `nixos/options/`・`nix-darwin/settings/` に置く
+- 新規ファイルは `git add` する（Nix は git 管理下のファイルしか見ない）
+
 ## layat による設定ファイル配置
 
 `~/.claude/*`・`~/.config/*` などの配置は

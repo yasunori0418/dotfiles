@@ -4,19 +4,20 @@
   ...
 }:
 {
+  nixpkgs.hostPlatform = "x86_64-linux";
 
   imports = [
-    (import ../options/networking.nix {
+    (import ../../../nixos/options/networking.nix {
       hostName = "iso";
       wifi-power-save = true;
     })
-    ../options/nix.nix
-    ../options/nixpkgs.nix
-    ../options/fonts.nix
-    ../options/time.nix
-    ../options/i18n.nix
-    ../options/services/resolved.nix
-    ../options/security.nix
+    ../../../nixos/options/nix.nix
+    ../../../nixos/options/nixpkgs.nix
+    ../../../nixos/options/fonts.nix
+    ../../../nixos/options/time.nix
+    ../../../nixos/options/i18n.nix
+    ../../../nixos/options/services/resolved.nix
+    ../../../nixos/options/security.nix
   ];
 
   # `nixos-rebuild build-image --image-variant iso-installer --flake .#iso` で生成する。
