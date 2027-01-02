@@ -76,6 +76,10 @@ follows = { nixpkgs = "nixpkgs" }
 url = "github:manic-systems/tack"
 omit_inputs = ["fenix"]
 
+[inputs.nib]
+url = "github:manic-systems/nib"
+omit_inputs = ["fenix"]
+
 [inputs.layat]
 url = "github:yasunori0418/layat"
 omit_inputs = ["haumea", "home-manager", "nix-darwin"]

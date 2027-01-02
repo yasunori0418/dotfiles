@@ -15,6 +15,7 @@
     "mac-app-util": "github:hraban/mac-app-util",
     "matt-skills": "github:mattpocock/skills",
     "neovim-nightly-overlay": "github:nix-community/neovim-nightly-overlay",
+    "nib": "github:manic-systems/nib",
     "nix-claude-code": "github:ryoppippi/nix-claude-code",
     "nix-darwin": "github:nix-darwin/nix-darwin",
     "nix-index-database": "github:nix-community/nix-index-database",
@@ -185,6 +186,15 @@
     "rev": "0f242ee0db43eed189cb35a9ad4c959514c24bda",
     "narHash": "sha256-fy/cwbVGFURRyKm4OoRGA2WntpsNnKw+Aqq66WXQhbY=",
     "lastModified": 1798848235,
+    "public": true
+  },
+  "nib": {
+    "type": "github",
+    "owner": "manic-systems",
+    "repo": "nib",
+    "rev": "ff9ea4b36355346de9dcb79230b1b3e6d4da8e7f",
+    "narHash": "sha256-sGDnkh/JjAXDIOkSdQntqQguYUyWejXZvtviqskubug=",
+    "lastModified": 1798752157,
     "public": true
   },
   "nix-claude-code": {

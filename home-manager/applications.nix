@@ -22,6 +22,7 @@ let
   cclens = inputs.cclens.packages.${system}.default;
   pixelrow = inputs.pixelrow.packages.${system}.default;
   inherit (inputs.tack.packages.${system}) tack;
+  nib = inputs.nib.packages.${system}.default;
   nvimOverlay = inputs.neovim-nightly-overlay.packages.${system}.neovim;
   nordic-darker = pkgs.callPackage ./packages/nordic-darker.nix { };
   # with pkgs より let 束縛が優先されるため、codingSupportTools の textlint はこちらを指す。
@@ -173,7 +174,7 @@ in
     emmet-ls
     jq-lsp
     myNurPkgs.kotlin-lsp
-    nixd
+    nib
     pyright
     sqls
     taplo

@@ -35,7 +35,7 @@ vim.lsp.enable({
     "jsonls", -- vscode-langservers-extracted
     "kotlin_lsp",
     -- "lua_ls",
-    "nixd",
+    "nib",
     "pyright",
     "rust_analyzer",
     "sqls",
