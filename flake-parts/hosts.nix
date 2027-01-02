@@ -13,7 +13,12 @@ localFlake:
 { inputs, lib, ... }:
 let
   hostsIn =
-    dir: lib.attrNames (lib.filterAttrs (_: type: type == "directory") (builtins.readDir dir));
+    dir:
+    lib.pipe dir [
+      builtins.readDir
+      (lib.filterAttrs (_: type: type == "directory"))
+      lib.attrNames
+    ];
 
   nixosHost =
     name:
