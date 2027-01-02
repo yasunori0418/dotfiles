@@ -115,18 +115,20 @@
 
             homeConfigurations =
               let
-                inherit (inputs.home-manager.lib) homeManagerConfiguration;
-                hmArgs = args "home-manager";
+                mkHome =
+                  system: module:
+                  inputs.home-manager.lib.homeManagerConfiguration {
+                    pkgs = import inputs.nixpkgs {
+                      inherit system;
+                      config.allowUnfree = true;
+                    };
+                    extraSpecialArgs = { inherit inputs; };
+                    modules = import ./home-manager/common.nix inputs module;
+                  };
               in
               {
-                linux = homeManagerConfiguration (hmArgs {
-                  profileName = "linux";
-                  system = "x86_64-linux";
-                });
-                macos = homeManagerConfiguration (hmArgs {
-                  profileName = "macos";
-                  system = "aarch64-darwin";
-                });
+                linux = mkHome "x86_64-linux" ./home-manager/linux;
+                macos = mkHome "aarch64-darwin" ./home-manager/macos;
               };
 
             darwinConfigurations =

@@ -82,7 +82,8 @@
     ]
     ++ services
     ++ systemd
-    ++ applications;
+    ++ applications
+    ++ [ ../home-manager.nix ];
 
   environment.sessionVariables = {
     # Waylandを使用する場合、Electronアプリ等の安定性を向上

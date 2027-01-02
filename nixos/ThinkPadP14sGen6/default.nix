@@ -82,7 +82,8 @@
     ]
     ++ services
     ++ systemd
-    ++ applications;
+    ++ applications
+    ++ [ ../home-manager.nix ];
 
   hardware = {
     enableRedistributableFirmware = true;
