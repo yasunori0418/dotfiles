@@ -4,27 +4,12 @@
   system,
   ...
 }:
-let
-  inherit (inputs)
-    nixpkgs
-    nixpkgs-stable
-    ;
-  pkgs-stable = import nixpkgs-stable {
-    inherit system;
-    config.allowUnfree = true;
-  };
-in
 {
-  pkgs = import nixpkgs {
+  pkgs = import inputs.nixpkgs {
     inherit system;
     config.allowUnfree = true;
   };
-  extraSpecialArgs = {
-    inherit
-      inputs
-      pkgs-stable
-      ;
-  };
+  extraSpecialArgs = { inherit inputs; };
   modules = [
     ./${profileName}
     inputs.nix-index-database.homeModules.default
